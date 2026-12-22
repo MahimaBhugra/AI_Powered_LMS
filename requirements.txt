@@ -1,0 +1,10 @@
+streamlit
+groq
+pymongo[srv]
+chromadb
+python-dotenv
+PyMuPDF
+python-docx
+bcrypt
+pydantic
+tokenizers>=0.13.3,<1.0
